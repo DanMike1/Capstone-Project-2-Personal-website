@@ -1,0 +1,62 @@
+body{
+    background-color: #F8F3EA;
+    font-family: "Radley", serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+/* Fonts */
+
+@import url("https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+.radley-regular {
+  font-family: "Radley", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.radley-regular-italic {
+  font-family: "Radley", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+.carlito-regular {
+  font-family: "Carlito", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.carlito-bold {
+  font-family: "Carlito", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+/*  */
+
+.Front-Para{
+    font-size:25px;
+}
+.Front-h1{
+    font-size:65px;
+}
+.mountain{
+    width: 100vw;
+}
+h2{
+  font-family: "Radley", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 25px;
+}
+h1{
+    color: #9b4819;
+    font-family: "Radley", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 25px;
+
+}
+.bg-brown{
+    background-color: #9b4819;
+    color: #F8F3EA;
+}
+
